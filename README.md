@@ -30,4 +30,12 @@ See [hotkeys](docs/Hotkeys.md) and [changelog](CHANGELOG.md). Historical notes i
 
 ## Credits and licensing
 
-Thanks to the headmod creators and community testers, including Evaan and NewBie. Publication permissions and licensing for contributed material must be confirmed before public distribution. No open-source license is granted by this draft.
+Credits and Licensing
+
+Special thanks to Evaan and Newbie for their assistance, feedback, and contributions during the development of HeadmodCompatibility.
+
+Thanks also to all community members who helped test the plugin and reported compatibility issues.
+
+The original plugin source code is released under the MIT License. Third-party contributions and expression mappings remain subject to their respective licensing terms.
+
+Contributions, suggestions, and bug reports are always welcome.
