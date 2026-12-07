@@ -1,0 +1,1 @@
+0.8.9: read-only geometry diagnostics. Ctrl+Shift+F10 exports face vertices, weights, bone matrices, triangles, mouth blendshape deltas and a copy of the saved reference. Transfer remains 0.8.8. Zip the HeadmodGeometry folder and send it. Not compiled or tested in Unity.

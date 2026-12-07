@@ -1,0 +1,1 @@
+Experimental KG Jubilee/Shion expression mapping, based on reported numbered shapes. Semantic equivalence untested. Eye sliders supported, eyebrow slider not mapped. KG mouth cap opt-in only. KG native and bone transfer excluded. Existing mapping file unchanged. Build and Studio test required.

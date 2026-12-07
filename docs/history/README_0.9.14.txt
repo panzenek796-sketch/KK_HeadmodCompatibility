@@ -1,0 +1,1 @@
+Experimental NASCA expression support for spidermecha_headmod and archerwomaan_headmod. Existing KKPE aliases are reused only when the destination exists. No mapping files changed. NASCA excluded from mouth weight transfer, native fallback and experimental bone bridge. KG remains diagnostic only. Source package; compile with Build.bat. Runtime testing required.

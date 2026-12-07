@@ -1,0 +1,1 @@
+Manual test: stop Timeline, backup scene, load calibrated iris profile, fix scale then seek. Position optional. Undo before card/scene change. Assumes unit/zero source baseline. No compilation or runtime verification. Changes are saved if scene is saved; undo is session only.

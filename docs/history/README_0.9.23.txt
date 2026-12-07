@@ -1,0 +1,1 @@
+Experimental: KG eye aliases now resolve through configured Evaan eye names; KG uses shared custom eye link key creation and ApplyLink path. Existing eye strength defaults, KG mapping table, mouth transfer and iris correction unchanged. Compile and runtime test required.

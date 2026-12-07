@@ -1,0 +1,1 @@
+Experimental iris profile persistence. Capture neutral in a clean scene, enable zero-based correction, save profile. Subsequent card bindings reload saved calibration. Not automatic neutral discovery; absolute tracks may be incompatible. Existing expression synchronization unchanged. Build and runtime test required.

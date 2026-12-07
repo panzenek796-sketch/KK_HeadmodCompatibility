@@ -1,0 +1,1 @@
+0.8.7: Manual transfer temporarily neutralizes target MouthMove and restores its local transform in finally, including rejection or exception. Existing reference format and shortcuts unchanged. Stop Timeline before transfer. Other bone transforms are not normalized. Experimental; compile and test in disposable scene. No automatic transfer.

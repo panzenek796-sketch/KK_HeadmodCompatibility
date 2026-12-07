@@ -1,0 +1,2 @@
+0.9.31 Experimental
+Ctrl+Shift+F5: select Compatibility (startup default), Native Hybrid (KKPE priority), or Native Override (native bridge bypasses KKPE ownership checks for fresh mapped samples). Override does not disable KKPE or guarantee final write order; manual animator priority and missing-data fallback remain. No new native hooks or mappings. Diagnostics every 3 seconds in both experimental modes. Build and runtime testing required.

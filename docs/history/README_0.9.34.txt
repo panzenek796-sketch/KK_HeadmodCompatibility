@@ -1,0 +1,1 @@
+Read-only Timeline track snapshot: Ctrl+Shift+F12. Output BepInEx/config/HeadmodCompatibility.Tracks.*.txt. First three keyframes per track, up to 2000 tracks. Reflection API not runtime verified. No changes to expression application.

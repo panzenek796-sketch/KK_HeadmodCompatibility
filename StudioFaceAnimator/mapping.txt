@@ -1,0 +1,7 @@
+# Alias=exact blendshape name; alternatives separated by 
+A=kuti_face.f00_a_l_op
+I=kuti_face.f00_i_l_op
+U=kuti_face.f00_u_l_op
+E=kuti_face.f00_e_l_op
+O=kuti_face.f00_o_l_op
+Smile=kuti_face.f00_niko_op

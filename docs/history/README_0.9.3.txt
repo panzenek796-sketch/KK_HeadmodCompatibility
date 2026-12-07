@@ -1,0 +1,1 @@
+0.9.3: donor capture accepts female heads regardless of author or head ID. Requires all five named mouth bones, valid bindposes and at least 20 weighted vertices. Rejects active runtime mesh clones. Transfer method unchanged from 0.9.2. Existing reference format and hotkeys unchanged. Owner identity limitation remains. Source only; compile and test in Studio.

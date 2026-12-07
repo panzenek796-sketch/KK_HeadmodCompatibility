@@ -1,0 +1,1 @@
+0.9.22 Experimental: KG uses the shared mouth cap and non-linked mouth path; KG origin aliases are refreshed and accepted by XML reader. Existing KG eye linking retained. No changes to mapping files, transfer, iris or other source files. Source only; compilation and Studio testing pending.

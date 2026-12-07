@@ -1,0 +1,1 @@
+Experimental KG mouth-only change from 0.9.20. Suppress ApplyLink for resolved KG mouth tracks only; leave eye linking unchanged. Apply configured Evaan mouth caps through KG aliases instead of broad override. Ctrl+Shift+F2 logs mouth dirty requests, link inputs and raw renderer weights. No transfer or iris changes. Source only; compile and runtime test required.

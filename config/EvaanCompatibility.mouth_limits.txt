@@ -1,0 +1,11 @@
+M_o=30
+M_Default_op=30
+M_odoroki=30
+M_bigas=30
+M_smile_op=30
+M_egao=30
+M_lonely_op=30
+M_os=30
+M_as=30
+M_is=30
+M_us=30

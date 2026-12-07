@@ -1,0 +1,1 @@
+Diagnostics-only update from 0.9.44 Stable. Ctrl+Shift+F12 reads both Boolean variants of GetAllInterpolables if necessary, merges results, and shows a status message. No keyframe editing. Build locally using Build.bat. Runtime untested.

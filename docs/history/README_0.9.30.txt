@@ -1,0 +1,1 @@
+Diagnostic build. Compatibility remains startup default. Native Experimental reports scope calls, native calls inside/outside scope, blendshape writes and owner count every three seconds. Logs candidate method signatures at startup. No new conversion or mapping changes. Build using Build.bat. Runtime not tested.

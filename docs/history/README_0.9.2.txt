@@ -1,0 +1,2 @@
+0.9.2: donor diagnostics and visible source indication. Existing Transfer method unchanged.
+Automatic cache remains keyed by female owner Transform; replacement that destroys owner still falls back to disk. Expanded female name matching; rejection reasons logged once per renderer/reason. F6 forces a scan and saves fallback as before. F7 reports counts of scene/file references selected (not necessarily successful transfers). No automatic mesh modification. Existing reference format unchanged. Build and test in Studio; not compiled here.

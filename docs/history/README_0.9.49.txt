@@ -1,0 +1,1 @@
+Experimental source build. Author detection extended to KG Kurohitosagi, NASCA and Rae (resolved head author or existing Rae card fallback). Existing Evaan/NewBie and GUID rules retained. KG neutral alias face.01 empty supported. No runtime verification. Run Build.bat on Windows with Koikatsu installed. Keep 0.9.48 DLL backup. No compiled DLL included.

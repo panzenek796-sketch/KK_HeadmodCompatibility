@@ -1,0 +1,5 @@
+# No verified numeric native pattern IDs supplied. Add only verified mappings.
+# Format: mouth.ID=closedBlendshape|openBlendshape
+# eyes.ID=closedBlendshape|openBlendshape
+# brow.ID=blendshape
+# Names may be existing vanilla mapping keys or exact Evaan mesh names.

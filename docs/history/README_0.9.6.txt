@@ -1,0 +1,1 @@
+0.9.6 Experimental: sliders -200%% to +200%%, integer percentage field and +/- buttons. Donor and transfer code unchanged. Negative values may invert deformation or scale; test on a disposable scene. Not compiled or tested in Unity.

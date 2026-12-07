@@ -1,0 +1,1 @@
+0.9.10 Experimental: retain face.M_ mask when present; otherwise use kuti_face.f00_ mouth shapes. Existing donor, transfer, sliders and mappings unchanged. Geometry export analysis only; not compiled or tested in Studio.

@@ -1,0 +1,1 @@
+Cache type lookup; skip inactive iris corrections; lightweight identity checks; full validation on polling. Save/capture/load notifications. Source-only, compile with Build.bat. Runtime isolation and performance not verified. Same-object same-slot replacement may evade lightweight identity until next poll.

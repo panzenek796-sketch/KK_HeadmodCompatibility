@@ -1,0 +1,1 @@
+0.9.25: Ctrl+Shift+F2 toggles iris transform trace (10 Hz, before/after our correction, not before/after Timeline). F3 panel adds optional zero-based position range 0-200%, saved per card. Rotation and scale diagnostic only. No automatic neutral capture. Existing baseline correction unchanged. Compile/runtime untested.

@@ -1,0 +1,1 @@
+0.9.13: diagnostic-only exact GUID classification for KG/NASCA candidates from prior card analysis. Existing acceptance and animation paths unchanged. Ctrl+F11 report includes family and hitomi transforms. Runtime GUID resolution and compilation require Studio testing.

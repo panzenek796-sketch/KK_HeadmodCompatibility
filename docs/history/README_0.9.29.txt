@@ -1,0 +1,1 @@
+Compatibility starts by default every session. Ctrl+Shift+F5 toggles Native Experimental. Screen notification and log report changes; Native applied and Native skipped messages are deduplicated. Based on 0.9.26 with experimental bridge from 0.9.28. No changes to iris correction or mappings. Native mode is not a complete track converter. Build and runtime testing required.

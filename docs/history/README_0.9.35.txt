@@ -1,0 +1,1 @@
+0.9.35: Added exact KG Mods OW2 Mei GUID to existing KG detection. Separate Rae card authorship diagnostic (Ctrl+Shift+F11), reads marco.authordata Authors MessagePack array via reflection. Authorship does not grant compatibility or change mapping. Runtime API and Mei expression compatibility untested. Build locally.

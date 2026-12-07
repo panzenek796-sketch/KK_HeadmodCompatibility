@@ -1,0 +1,1 @@
+Experimental source build. Adds Garnet GUID and missing-author NewBie fallback using card AuthorData plus face layout. Fallback is not cached by head slot. No tear or expression mapping changes. Build with Build.bat; compile and Studio testing pending.

@@ -1,0 +1,1 @@
+Diagnostic build. Adds prefix observation of string/int float SetBlendShapeWeight overloads, if present. Experimental modes only. Reports originalInside, originalOutside, originalMapped and first observed values. Disables redundant post-correction replay. No independent conversion yet. Compatibility, mappings and profiles unchanged. Build locally; runtime not tested.

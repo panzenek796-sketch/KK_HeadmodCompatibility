@@ -1,0 +1,2 @@
+# Maximum weight (0-100); 100 disables cap. Restart Studio.
+T_lick2=25

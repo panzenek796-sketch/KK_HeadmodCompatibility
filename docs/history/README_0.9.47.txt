@@ -1,0 +1,1 @@
+Diagnostics only. Ctrl+Shift+F12 exports KKPE bone parameter fields, transform hierarchy, object identity hints and higher precision Vector3 key values. No keyframe edits. Runtime and compilation not verified.
