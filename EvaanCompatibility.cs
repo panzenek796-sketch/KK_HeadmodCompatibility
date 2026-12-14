@@ -8,7 +8,7 @@ using BepInEx;
 using HarmonyLib;
 using UnityEngine;
 
-[BepInPlugin("local.evaan.kkpe.compat", "Evaan KKPE Compatibility", "0.9.50")]
+[BepInPlugin("local.evaan.kkpe.compat", "Evaan KKPE Compatibility", "0.9.51")]
 public class EvaanCompatibility : BaseUnityPlugin {
     static EvaanCompatibility self;
     Harmony harmony;
@@ -105,6 +105,7 @@ public class EvaanCompatibility : BaseUnityPlugin {
         string family=accepted?(newbie?"NewBie":"Evaan"):"Other/Unresolved";
         if(info!=null && !string.IsNullOrEmpty(guid) && (string.Equals(author,"KG Kurohitosagi",StringComparison.OrdinalIgnoreCase)||string.Equals(guid,"KG Mods Blackcat",StringComparison.OrdinalIgnoreCase)||string.Equals(guid,"KG Mods Jubilee Head",StringComparison.OrdinalIgnoreCase)||string.Equals(guid,"KG Mods Shion Head",StringComparison.OrdinalIgnoreCase)||string.Equals(guid,"KG Mods OW2 Mei",StringComparison.OrdinalIgnoreCase))) { family="KG Kurohitosagi (experimental expressions)"; accepted=true; }
         if(info!=null && !string.IsNullOrEmpty(guid) && (string.Equals(author,"NASCA",StringComparison.OrdinalIgnoreCase)||string.Equals(guid,"spidermecha_headmod",StringComparison.OrdinalIgnoreCase)||string.Equals(guid,"archerwomaan_headmod",StringComparison.OrdinalIgnoreCase))) { family="NASCA (experimental expressions)"; accepted=true; }
+        if(info!=null && string.Equals(guid,"pk_mama463433584",StringComparison.OrdinalIgnoreCase)) { family="Haruno Chika (experimental expressions)"; accepted=true; }
         if(info!=null || slot<100000000) { decisions[slot]=accepted; detectedFamilies[slot]=family; }
         self.Logger.LogInfo("Headmod detection: headId="+slot+", GUID="+guid+", author="+author+", accepted="+accepted+", family="+family);
         return accepted || NewbieCompatible(owner,slot) || RaeCompatible(owner,slot);
@@ -203,7 +204,7 @@ public class EvaanCompatibility : BaseUnityPlugin {
             Logger.LogInfo("Original weight diagnostic hook: "+method);
           }
         } catch(Exception ex) { Logger.LogWarning("Original weight hook: "+ex.Message); }
-        Logger.LogInfo("Evaan 0.9.50 automatic mapping ready: runtime mouth and tongue caps, refresh, XML and eye-link hooks installed");
+        Logger.LogInfo("Evaan 0.9.51 automatic mapping ready: runtime mouth and tongue caps, refresh, XML and eye-link hooks installed");
       } catch(Exception ex){Logger.LogError(ex); if(harmony!=null) harmony.UnpatchSelf();}
     }
     void LoadMapping() {
